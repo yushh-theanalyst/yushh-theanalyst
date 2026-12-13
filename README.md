@@ -30,6 +30,8 @@ On this GitHub profile, I will upload my analyst-related projects including dash
 | Weather Analytics Dashboard | Power BI + SQLite | [View Project](https://github.com/yushh-theanalyst/the-capstone-project-weather-analytics) |
 | Hacker News SQL Analysis | SQL + BigQuery | [View Project](https://github.com/yushh-theanalyst/hacker-news-sql-analysis) |
 
+Click on any project to view detailed analysis, insights, and code.
+
 ## Goal
 
 My goal is to build real-world data analysis projects, improve my analytical thinking, and create dashboards that make data easy to understand and useful for decision-making.
