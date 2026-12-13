@@ -1,41 +1,48 @@
-# Hi, I'm Ayush Mishra
+# Ayush Mishra | Data Analyst
 
-I am an aspiring Data Analyst currently learning and building projects in **Excel, SQL, Power BI, Python, and Data Visualization**.
+I build data-driven projects that transform raw data into meaningful insights and support better decision-making.
 
-On this GitHub profile, I will upload my analyst-related projects including dashboards, datasets, reports, SQL queries, and business insight projects.
+My work spans **SQL, Python, Excel, Power BI, and Data Visualization**, with a focus on data analysis, business intelligence, interactive dashboards, and applied machine learning.
+
+I believe data is valuable not just for what it contains, but for the insights and decisions it helps uncover.
 
 ## About Me
 
-- Currently learning Data Analysis and Business Intelligence
-- Building projects using Excel, SQL, Power BI, and Python
-- Interested in converting raw data into meaningful insights
-- Practicing dashboards, data cleaning, visualization, and reporting
+- Focused on Data Analytics and Business Intelligence.
+- Experienced in working with data using SQL, Python, and Excel.
+- Building interactive dashboards and analytical applications.
+- Exploring data patterns, identifying trends, and communicating insights.
+- Applying analytical and machine learning techniques to real-world projects.
 
-## Skills & Tools
+## Technical Skills
 
-- Microsoft Excel
-- SQL
-- Power BI
-- Python
-- Data Cleaning
-- Data Visualization
-- Pivot Tables
-- Dashboard Design
-- Business Insights
-## My Projects
+| Category | Tools & Technologies |
+|---|---|
+| Data Analysis | Excel, SQL, Python |
+| Data Visualization | Power BI, Plotly |
+| Python Libraries | Pandas, NumPy, Scikit-learn |
+| Databases | SQLite, BigQuery |
+| Application Development | Streamlit |
+| Core Concepts | Data Cleaning, Exploratory Data Analysis, Dashboard Design, Business Intelligence |
 
-| Project | Tool | Link |
+## Featured Projects
+
+| Project | Technologies | Repository |
 |---|---|---|
-| Stocksense India  |Excel+Python(Numpy,Pandas,Plotly),Streamlit, ML(Scikit-learn, Linear & Logistic regression ,Desicion tree,Random forest,XGBoost)| [View Project](https://github.com/yushh-theanalyst/Stocksense-india) |
-| Weather Analytics Dashboard | Power BI + SQLite | [View Project](https://github.com/yushh-theanalyst/the-capstone-project-weather-analytics) |
-| Hacker News SQL Analysis | SQL + BigQuery | [View Project](https://github.com/yushh-theanalyst/hacker-news-sql-analysis) |
+| **StockSense India** | Python, Excel, Pandas, NumPy, Plotly, Streamlit, Scikit-learn | [View Project](https://github.com/yushh-theanalyst/Stocksense-india) |
+| **Weather Analytics Dashboard** | Power BI, SQLite | [View Project](https://github.com/yushh-theanalyst/the-capstone-project-weather-analytics) |
+| **Hacker News SQL Analysis** | SQL, Google BigQuery | [View Project](https://github.com/yushh-theanalyst/hacker-news-sql-analysis) |
 
-Click on any project to view detailed analysis, insights, and code.
+Each project reflects my approach to working with data: analyzing datasets, uncovering patterns, visualizing findings, and presenting meaningful insights.
 
-## Goal
+## What Drives My Work
 
-My goal is to build real-world data analysis projects, improve my analytical thinking, and create dashboards that make data easy to understand and useful for decision-making.
+My focus is on developing practical analytical skills through projects that go beyond writing queries or creating charts.
 
-## Connect With Me
+I aim to combine **analytical thinking, technical problem-solving, and business understanding** to turn complex data into clear and actionable insights.
 
-I am currently sharing my journey as an aspiring Data Analyst through practical projects and continuous learning.
+## Let's Connect
+
+I'm always interested in connecting with fellow data enthusiasts, analysts, and people working on data-driven solutions.
+
+Thanks for visiting my profile!
